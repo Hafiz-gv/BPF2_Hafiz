@@ -1,0 +1,94 @@
+/* Reset & body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    background-size: 300% 300%;
+    animation: bgMove 10s ease infinite;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Animasi background */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Card */
+.card {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 20px rgba(0, 255, 200, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.card:hover {
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 0 30px rgba(0, 255, 200, 0.5);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #00ffe0, #00c3ff, #a100ff);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: textFlow 4s linear infinite;
+}
+
+/* Animasi teks */
+@keyframes textFlow {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+}
+
+/* Paragraph */
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e0f7fa;
+}
+
+/* Divider */
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #00ffe0, transparent);
+    margin: 20px 0;
+}
+
+/* Small text */
+small {
+    display: block;
+    text-align: center;
+    color: #a0f0ff;
+    font-style: italic;
+    margin-top: 12px;
+}
+
+/* Fade animation */
+.card, h1, p {
+    animation: fadeSmooth 0.8s ease;
+}
+
+@keyframes fadeSmooth {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

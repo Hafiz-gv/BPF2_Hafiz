@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Burger Spesial",
+    "price": "Rp 25.000",
+    "image": "/download.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Pizza Mozarella",
+    "price": "Rp 45.000",
+    "image": "/download.jpg"
+  },
+  {
+    "id": 3,
+    "name": "French Fries",
+    "price": "Rp 15.000",
+    "image": "/download.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Crispy",
+    "price": "Rp 30.000",
+    "image": "/download.jpg"
+  }
+]
